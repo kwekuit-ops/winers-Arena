@@ -1,11 +1,11 @@
 import { useState, useCallback } from 'react';
 import {
-  Gamepad2,
   Link2,
   CheckCheck,
 } from 'lucide-react';
 
 import { WHATSAPP_URL } from '../config';
+import profileImg from '../assets/profile.jpg';
 import Toast from './Toast';
 
 /* ── WhatsApp SVG icon (official brand mark) ── */
@@ -52,10 +52,13 @@ export default function LandingPage() {
 
           {/* ── 1. Logo ── */}
           <section className="logo-section" aria-label="Join Biggest Adwoa">
-            <div className="logo-icon-wrap" aria-hidden="true">
-              <Gamepad2 size={34} strokeWidth={1.8} />
+            <div className="logo-icon-wrap logo-avatar-wrap">
+              <img src={profileImg} alt="Biggest Adwoa" className="logo-avatar" />
             </div>
             <h1 className="logo-name">Join Biggest Adwoa</h1>
+            <p className="logo-bio">
+              I am the Biggest Adwoa — join me, let&apos;s make money online.
+            </p>
           </section>
 
 
