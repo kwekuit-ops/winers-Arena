@@ -51,11 +51,11 @@ export default function LandingPage() {
         <main className="main-card" role="main">
 
           {/* ── 1. Logo ── */}
-          <section className="logo-section" aria-label="Winners Arena branding">
+          <section className="logo-section" aria-label="Join Biggest Adwoa">
             <div className="logo-icon-wrap" aria-hidden="true">
               <Gamepad2 size={34} strokeWidth={1.8} />
             </div>
-            <h1 className="logo-name">Winners Arena</h1>
+            <h1 className="logo-name">Join Biggest Adwoa</h1>
           </section>
 
 
@@ -67,7 +67,7 @@ export default function LandingPage() {
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-whatsapp"
-              aria-label="Join the Winners Arena WhatsApp community"
+              aria-label="Join Biggest Adwoa WhatsApp community"
             >
               <span className="btn-icon"><WhatsAppIcon /></span>
               Join WhatsApp Community

@@ -140,11 +140,12 @@ body {
   font-size: 1.75rem;
   font-weight: 800;
   letter-spacing: -0.5px;
+  text-align: center;
   background: linear-gradient(90deg, #e8f0ff 0%, #a8c8ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
-  line-height: 1;
+  line-height: 1.2;
 }
 
 .logo-tagline {
