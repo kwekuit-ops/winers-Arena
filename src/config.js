@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────
-//  Join Biggest Adwoa – Community Link Configuration
+//  Biggest Adwoa – Community Link Configuration
 //  Update these URLs to point to your communities
 // ─────────────────────────────────────────────
 

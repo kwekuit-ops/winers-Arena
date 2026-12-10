@@ -51,11 +51,11 @@ export default function LandingPage() {
         <main className="main-card" role="main">
 
           {/* ── 1. Logo ── */}
-          <section className="logo-section" aria-label="Join Biggest Adwoa">
+          <section className="logo-section" aria-label="Biggest Adwoa">
             <div className="logo-icon-wrap logo-avatar-wrap">
               <img src={profileImg} alt="Biggest Adwoa" className="logo-avatar" />
             </div>
-            <h1 className="logo-name">Join Biggest Adwoa</h1>
+            <h1 className="logo-name">Biggest Adwoa</h1>
             <p className="logo-bio">
               I am the Biggest Adwoa — join me, let&apos;s make money online.
             </p>
